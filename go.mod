@@ -4,6 +4,8 @@ go 1.26.3
 
 require github.com/flaviorique10/microservices-proto/golang/order v0.0.0-00010101000000-000000000000
 
+require github.com/flaviorique10/microservices-proto/golang/payment v0.0.0-00010101000000-000000000000
+
 require (
 	google.golang.org/grpc v1.81.1
 	gorm.io/driver/mysql v1.6.0
@@ -23,3 +25,5 @@ require (
 )
 
 replace github.com/flaviorique10/microservices-proto/golang/order => ../../microservices-proto/golang/order
+
+replace github.com/flaviorique10/microservices-proto/golang/payment => ../../microservices-proto/golang/payment
