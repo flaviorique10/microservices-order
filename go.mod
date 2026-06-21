@@ -7,6 +7,7 @@ require github.com/flaviorique10/microservices-proto/golang/order v0.0.0-0001010
 require github.com/flaviorique10/microservices-proto/golang/payment v0.0.0-00010101000000-000000000000
 
 require (
+	github.com/grpc-ecosystem/go-grpc-middleware v1.4.0
 	google.golang.org/grpc v1.81.1
 	gorm.io/driver/mysql v1.6.0
 	gorm.io/gorm v1.31.1
